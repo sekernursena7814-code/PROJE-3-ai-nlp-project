@@ -1,8 +1,11 @@
 [theme]
-primaryColor = "#2563eb"
-backgroundColor = "#f8fafc"
-secondaryBackgroundColor = "#eef2ff"
-textColor = "#172033"
+base = "light"
+primaryColor = "#8a5a00"
+backgroundColor = "#fffcf1"
+secondaryBackgroundColor = "#fff2cc"
+textColor = "#2b2415"
+linkColor = "#805200"
+yellowColor = "#9b6b00"
 baseRadius = "0.75rem"
 showWidgetBorder = true
 
