@@ -15,8 +15,8 @@ if str(ROOT) not in sys.path:
 load_dotenv(ROOT / ".env")
 
 st.set_page_config(
-    page_title="NLP Duygu Analizi",
-    page_icon=":material/psychology:",
+    page_title="NLP duygu analizi",
+    page_icon="🤖",
     layout="wide",
 )
 
@@ -50,8 +50,8 @@ def analyze(text: str) -> tuple[str, float]:
     return result.label, result.score
 
 
-st.title("NLP duygu analizi")
-st.caption("Metnin olumlu, olumsuz veya nötr tonunu analiz eder.")
+st.title("NLP duygu analizi 🤖")
+st.caption("Metnini gir; robot yardımcın olumlu, olumsuz veya nötr tonu analiz etsin.")
 
 with st.container(border=True):
     text = st.text_area(
