@@ -50,8 +50,36 @@ def analyze(text: str) -> tuple[str, float]:
     return result.label, result.score
 
 
-st.title("NLP duygu analizi 🤖")
-st.caption("Metnini gir; robot yardımcın olumlu, olumsuz veya nötr tonu analiz etsin.")
+robot_col, intro_col = st.columns([1, 6], vertical_alignment="center")
+with robot_col:
+    st.html("""
+        <style>
+        @keyframes nlp-robot-bob {
+            0%, 100% { transform: translateY(0) rotate(-4deg); }
+            50% { transform: translateY(-10px) rotate(4deg); }
+        }
+        .nlp-robot {
+            display: grid;
+            place-items: center;
+            width: 5rem;
+            aspect-ratio: 1;
+            margin: 0.25rem auto;
+            border: 2px solid #c98214;
+            border-radius: 50%;
+            background: linear-gradient(145deg, #fff4bf, #f8c64e 55%, #f7a94b);
+            box-shadow: 0 0.4rem 1rem #8a5a0033;
+            font-size: 3.35rem;
+            animation: nlp-robot-bob 2.2s ease-in-out infinite;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .nlp-robot { animation: none; }
+        }
+        </style>
+        <div class="nlp-robot" role="img" aria-label="Duygu analizi robotu">🤖</div>
+    """)
+with intro_col:
+    st.title("NLP duygu analizi")
+    st.caption("Metnini gir; robot yardımcın olumlu, olumsuz veya nötr tonu analiz etsin.")
 
 with st.container(border=True):
     text = st.text_area(

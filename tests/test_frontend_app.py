@@ -9,7 +9,7 @@ def test_initial_frontend_state():
     at = AppTest.from_file(APP_PATH).run(timeout=10)
 
     assert not at.exception
-    assert at.title[0].value == "NLP duygu analizi 🤖"
+    assert at.title[0].value == "NLP duygu analizi"
     assert at.text_area(key="analysis_text")
 
 
